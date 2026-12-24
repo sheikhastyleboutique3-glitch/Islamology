@@ -1,0 +1,1051 @@
+{
+ "10.2307/2183914": {
+  "title": "What Is It Like to Be a Bat?",
+  "au": [
+   "Nagel, Thomas"
+  ],
+  "j": "The Philosophical Review",
+  "y": 1974,
+  "vol": "83",
+  "iss": "4",
+  "pg": "435"
+ },
+ "10.2307/1414531": {
+  "title": "Electrophysiology of Mental Activities",
+  "au": [
+   "Jacobson, Edmund"
+  ],
+  "j": "The American Journal of Psychology",
+  "y": 1932,
+  "vol": "44",
+  "iss": "4",
+  "pg": "677"
+ },
+ "10.1097/00000542-194701000-00001": {
+  "title": "THE LACK OF CEREBRAL EFFECTS OF d -TUBOCUARINE",
+  "au": [
+   "SMITH, SCOTT M.",
+   "BROWN, HUGH O.",
+   "TOMAN, JAMES E. P.",
+   "GOODMAN, LOUIS S."
+  ],
+  "j": "Anesthesiology",
+  "y": 1947,
+  "vol": "8",
+  "iss": "1",
+  "pg": "1-14"
+ },
+ "10.1016/j.bbr.2013.12.001": {
+  "title": "Repeated nicotine exposure during adolescence alters reward-related learning in male and female rats",
+  "au": [
+   "Quick, Stacey L.",
+   "Olausson, Peter",
+   "Addy, Nii A.",
+   "Taylor, Jane R."
+  ],
+  "j": "Behavioural Brain Research",
+  "y": 2014,
+  "vol": "261",
+  "iss": null,
+  "pg": "171-176"
+ },
+ "10.3389/neuro.09.031.2009": {
+  "title": "The human brain in numbers: a linearly scaled-up primate brain",
+  "au": [
+   "Herculano-Houzel, Suzana"
+  ],
+  "j": "Frontiers in Human Neuroscience",
+  "y": 2009,
+  "vol": "3",
+  "iss": null,
+  "pg": null
+ },
+ "10.1002/cne.21974": {
+  "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled‐up primate brain",
+  "au": [
+   "Azevedo, Frederico A.C.",
+   "Carvalho, Ludmila R.B.",
+   "Grinberg, Lea T.",
+   "Farfel, José Marcelo",
+   "Ferretti, Renata E.L.",
+   "Leite, Renata E.P."
+  ],
+  "j": "Journal of Comparative Neurology",
+  "y": 2009,
+  "vol": "513",
+  "iss": "5",
+  "pg": "532-541"
+ },
+ "10.1073/pnas.070039597": {
+  "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+  "au": [
+   "Maguire, Eleanor A.",
+   "Gadian, David G.",
+   "Johnsrude, Ingrid S.",
+   "Good, Catriona D.",
+   "Ashburner, John",
+   "Frackowiak, Richard S. J."
+  ],
+  "j": "Proceedings of the National Academy of Sciences",
+  "y": 2000,
+  "vol": "97",
+  "iss": "8",
+  "pg": "4398-4403"
+ },
+ "10.1098/rstb.2014.0167": {
+  "title": "Consciousness: here, there and everywhere?",
+  "au": [
+   "Tononi, Giulio",
+   "Koch, Christof"
+  ],
+  "j": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+  "y": 2015,
+  "vol": "370",
+  "iss": "1668",
+  "pg": "20140167"
+ },
+ "10.1176/ajp.134.12.1335": {
+  "title": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "au": [],
+  "j": "American Journal of Psychiatry",
+  "y": 1977,
+  "vol": "134",
+  "iss": "12",
+  "pg": "1335-1348"
+ },
+ "10.1016/j.conb.2008.06.002": {
+  "title": "Human time perception and its illusions",
+  "au": [
+   "Eagleman, David M"
+  ],
+  "j": "Current Opinion in Neurobiology",
+  "y": 2008,
+  "vol": "18",
+  "iss": "2",
+  "pg": "131-136"
+ },
+ "10.1017/S0140525X12000477": {
+  "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+  "au": [
+   "Clark, Andy"
+  ],
+  "j": "Behavioral and Brain Sciences",
+  "y": 2013,
+  "vol": "36",
+  "iss": "3",
+  "pg": "181-204"
+ },
+ "10.1038/nrn2787": {
+  "title": "The free-energy principle: a unified brain theory?",
+  "au": [
+   "Friston, Karl"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2010,
+  "vol": "11",
+  "iss": "2",
+  "pg": "127-138"
+ },
+ "10.1146/annurev.neuro.27.070203.144157": {
+  "title": "THE AMYGDALA MODULATES THE CONSOLIDATION OF MEMORIES OF EMOTIONALLY AROUSING EXPERIENCES",
+  "au": [
+   "McGaugh, James L."
+  ],
+  "j": "Annual Review of Neuroscience",
+  "y": 2004,
+  "vol": "27",
+  "iss": "1",
+  "pg": "1-28"
+ },
+ "10.1016/j.tins.2017.02.004": {
+  "title": "Where Does EEG Come From and What Does It Mean?",
+  "au": [
+   "Cohen, Michael X"
+  ],
+  "j": "Trends in Neurosciences",
+  "y": 2017,
+  "vol": "40",
+  "iss": "4",
+  "pg": "208-218"
+ },
+ "10.1038/nrn3241": {
+  "title": "The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes",
+  "au": [
+   "Buzsáki, György",
+   "Anastassiou, Costas A.",
+   "Koch, Christof"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2012,
+  "vol": "13",
+  "iss": "6",
+  "pg": "407-420"
+ },
+ "10.1016/S0165-0173(98)00056-3": {
+  "title": "EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis",
+  "au": [
+   "Klimesch, Wolfgang"
+  ],
+  "j": "Brain Research Reviews",
+  "y": 1999,
+  "vol": "29",
+  "iss": "2-3",
+  "pg": "169-195"
+ },
+ "10.1016/j.tics.2013.02.007": {
+  "title": "The neurochemistry of music",
+  "au": [
+   "Chanda, Mona Lisa",
+   "Levitin, Daniel J."
+  ],
+  "j": "Trends in Cognitive Sciences",
+  "y": 2013,
+  "vol": "17",
+  "iss": "4",
+  "pg": "179-193"
+ },
+ "10.1016/j.jacc.2017.12.006": {
+  "title": "Lipids, Lipoproteins, and Metabolites and Risk of Myocardial Infarction and Stroke",
+  "au": [
+   "Holmes, Michael V.",
+   "Millwood, Iona Y.",
+   "Kartsonaki, Christiana",
+   "Hill, Michael R.",
+   "Bennett, Derrick A.",
+   "Boxall, Ruth"
+  ],
+  "j": "Journal of the American College of Cardiology",
+  "y": 2018,
+  "vol": "71",
+  "iss": "6",
+  "pg": "620-632"
+ },
+ "10.1016/j.tics.2011.12.007": {
+  "title": "Brain-to-brain coupling: a mechanism for creating and sharing a social world",
+  "au": [
+   "Hasson, Uri",
+   "Ghazanfar, Asif A.",
+   "Galantucci, Bruno",
+   "Garrod, Simon",
+   "Keysers, Christian"
+  ],
+  "j": "Trends in Cognitive Sciences",
+  "y": 2012,
+  "vol": "16",
+  "iss": "2",
+  "pg": "114-121"
+ },
+ "10.1371/journal.pone.0024893": {
+  "title": "Cardiac and Respiratory Patterns Synchronize between Persons during Choir Singing",
+  "au": [
+   "Müller, Viktor",
+   "Lindenberger, Ulman"
+  ],
+  "j": "PLoS ONE",
+  "y": 2011,
+  "vol": "6",
+  "iss": "9",
+  "pg": "e24893"
+ },
+ "10.3389/fpsyg.2013.00334": {
+  "title": "Music structure determines heart rate variability of singers",
+  "au": [
+   "Vickhoff, Björn",
+   "Malmgren, Helge",
+   "Åström, Rickard",
+   "Nyberg, Gunnar",
+   "Ekström, Seth-Reino",
+   "Engwall, Mathias"
+  ],
+  "j": "Frontiers in Psychology",
+  "y": 2013,
+  "vol": "4",
+  "iss": null,
+  "pg": null
+ },
+ "10.3389/fpsyg.2014.00756": {
+  "title": "Heart rate variability biofeedback: how and why does it work?",
+  "au": [
+   "Lehrer, Paul M.",
+   "Gevirtz, Richard"
+  ],
+  "j": "Frontiers in Psychology",
+  "y": 2014,
+  "vol": "5",
+  "iss": null,
+  "pg": null
+ },
+ "10.1016/j.tics.2005.08.011": {
+  "title": "A mechanism for cognitive dynamics: neuronal communication through neuronal coherence",
+  "au": [
+   "Fries, Pascal"
+  ],
+  "j": "Trends in Cognitive Sciences",
+  "y": 2005,
+  "vol": "9",
+  "iss": "10",
+  "pg": "474-480"
+ },
+ "10.1147/rd.53.0183": {
+  "title": "Irreversibility and Heat Generation in the Computing Process",
+  "au": [
+   "Landauer, R."
+  ],
+  "j": "IBM Journal of Research and Development",
+  "y": 1961,
+  "vol": "5",
+  "iss": "3",
+  "pg": "183-191"
+ },
+ "10.1103/PhysRevE.61.4194": {
+  "title": "Importance of quantum decoherence in brain processes",
+  "au": [
+   "Tegmark, Max"
+  ],
+  "j": "Physical Review E",
+  "y": 2000,
+  "vol": "61",
+  "iss": "4",
+  "pg": "4194-4206"
+ },
+ "10.1126/science.177.4047.393": {
+  "title": "More Is Different",
+  "au": [
+   "Anderson, P. W."
+  ],
+  "j": "Science",
+  "y": 1972,
+  "vol": "177",
+  "iss": "4047",
+  "pg": "393-396"
+ },
+ "10.1073/pnas.1015950108": {
+  "title": "Exercise training increases size of hippocampus and improves memory",
+  "au": [
+   "Erickson, Kirk I.",
+   "Voss, Michelle W.",
+   "Prakash, Ruchika Shaurya",
+   "Basak, Chandramallika",
+   "Szabo, Amanda",
+   "Chaddock, Laura"
+  ],
+  "j": "Proceedings of the National Academy of Sciences",
+  "y": 2011,
+  "vol": "108",
+  "iss": "7",
+  "pg": "3017-3022"
+ },
+ "10.1093/sleep/26.2.117": {
+  "title": "The Cumulative Cost of Additional Wakefulness: Dose-Response Effects on Neurobehavioral Functions and Sleep Physiology From Chronic Sleep Restriction and Total Sleep Deprivation",
+  "au": [
+   "Van Dongen, Hans P.A.",
+   "Maislin, Greg",
+   "Mullington, Janet M.",
+   "Dinges, David F."
+  ],
+  "j": "Sleep",
+  "y": 2003,
+  "vol": "26",
+  "iss": "2",
+  "pg": "117-126"
+ },
+ "10.1177/1745691616652873": {
+  "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+  "au": [
+   "Hagger, M. S.",
+   "Chatzisarantis, N. L. D.",
+   "Alberts, H.",
+   "Anggono, C. O.",
+   "Batailler, C.",
+   "Birt, A. R."
+  ],
+  "j": "Perspectives on Psychological Science",
+  "y": 2016,
+  "vol": "11",
+  "iss": "4",
+  "pg": "546-573"
+ },
+ "10.1037/0003-066X.54.7.493": {
+  "title": "Implementation intentions: Strong effects of simple plans.",
+  "au": [
+   "Gollwitzer, Peter M."
+  ],
+  "j": "American Psychologist",
+  "y": 1999,
+  "vol": "54",
+  "iss": "7",
+  "pg": "493-503"
+ },
+ "10.1145/1357054.1357072": {
+  "title": "The cost of interrupted work",
+  "au": [
+   "Mark, Gloria",
+   "Gudith, Daniela",
+   "Klocke, Ulrich"
+  ],
+  "j": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+  "y": 2008,
+  "vol": null,
+  "iss": null,
+  "pg": "107-110"
+ },
+ "10.1207/S15327965PLI1104_01": {
+  "title": "The \"What\" and \"Why\" of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+  "au": [
+   "Deci, Edward L.",
+   "Ryan, Richard M."
+  ],
+  "j": "Psychological Inquiry",
+  "y": 2000,
+  "vol": "11",
+  "iss": "4",
+  "pg": "227-268"
+ },
+ "10.1017/S0048577201393198": {
+  "title": "Emotion regulation: Affective, cognitive, and social consequences",
+  "au": [
+   "Gross, James J."
+  ],
+  "j": "Psychophysiology",
+  "y": 2002,
+  "vol": "39",
+  "iss": "3",
+  "pg": "281-291"
+ },
+ "10.1111/j.1467-9280.2007.01916.x": {
+  "title": "Putting Feelings Into Words",
+  "au": [
+   "Lieberman, Matthew D.",
+   "Eisenberger, Naomi I.",
+   "Crockett, Molly J.",
+   "Tom, Sabrina M.",
+   "Pfeifer, Jennifer H.",
+   "Way, Baldwin M."
+  ],
+  "j": "Psychological Science",
+  "y": 2007,
+  "vol": "18",
+  "iss": "5",
+  "pg": "421-428"
+ },
+ "10.1136/bjsports-2020-102955": {
+  "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour",
+  "au": [
+   "Bull, Fiona C",
+   "Al-Ansari, Salih S",
+   "Biddle, Stuart",
+   "Borodulin, Katja",
+   "Buman, Matthew P",
+   "Cardon, Greet"
+  ],
+  "j": "British Journal of Sports Medicine",
+  "y": 2020,
+  "vol": "54",
+  "iss": "24",
+  "pg": "1451-1462"
+ },
+ "10.5665/sleep.4716": {
+  "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
+  "au": [
+   "Watson, Nathaniel F.",
+   "Badr, M. Safwan",
+   "Belenky, Gregory",
+   "Bliwise, Donald L.",
+   "Buxton, Orfeu M.",
+   "Buysse, Daniel"
+  ],
+  "j": "SLEEP",
+  "y": 2015,
+  "vol": null,
+  "iss": null,
+  "pg": null
+ },
+ "10.1037/h0024648": {
+  "title": "Inference of attitudes from nonverbal communication in two channels.",
+  "au": [
+   "Mehrabian, Albert",
+   "Ferris, Susan R."
+  ],
+  "j": "Journal of Consulting Psychology",
+  "y": 1967,
+  "vol": "31",
+  "iss": "3",
+  "pg": "248-252"
+ },
+ "10.1177/1534582304267187": {
+  "title": "The Functional Architecture of Human Empathy",
+  "au": [
+   "Decety, Jean",
+   "Jackson, Philip L."
+  ],
+  "j": "Behavioral and Cognitive Neuroscience Reviews",
+  "y": 2004,
+  "vol": "3",
+  "iss": "2",
+  "pg": "71-100"
+ },
+ "10.1126/science.1093535": {
+  "title": "Empathy for Pain Involves the Affective but not Sensory Components of Pain",
+  "au": [
+   "Singer, Tania",
+   "Seymour, Ben",
+   "O'Doherty, John",
+   "Kaube, Holger",
+   "Dolan, Raymond J.",
+   "Frith, Chris D."
+  ],
+  "j": "Science",
+  "y": 2004,
+  "vol": "303",
+  "iss": "5661",
+  "pg": "1157-1162"
+ },
+ "10.1146/annurev.psych.55.090902.142015": {
+  "title": "Social Influence: Compliance and Conformity",
+  "au": [
+   "Cialdini, Robert B.",
+   "Goldstein, Noah J."
+  ],
+  "j": "Annual Review of Psychology",
+  "y": 2004,
+  "vol": "55",
+  "iss": "1",
+  "pg": "591-621"
+ },
+ "10.1111/1467-8721.ep10770953": {
+  "title": "Emotional Contagion",
+  "au": [
+   "Hatfield, Elaine",
+   "Cacioppo, John T.",
+   "Rapson, Richard L."
+  ],
+  "j": "Current Directions in Psychological Science",
+  "y": 1993,
+  "vol": "2",
+  "iss": "3",
+  "pg": "96-100"
+ },
+ "10.1111/1467-9280.00221": {
+  "title": "Unconscious Facial Reactions to Emotional Facial Expressions",
+  "au": [
+   "Dimberg, Ulf",
+   "Thunberg, Monika",
+   "Elmehed, Kurt"
+  ],
+  "j": "Psychological Science",
+  "y": 2000,
+  "vol": "11",
+  "iss": "1",
+  "pg": "86-89"
+ },
+ "10.1002/14651858.CD003974.pub3": {
+  "title": "Placebo interventions for all clinical conditions",
+  "au": [
+   "Hróbjartsson, Asbjørn",
+   "Gøtzsche, Peter C"
+  ],
+  "j": "Cochrane Database of Systematic Reviews",
+  "y": 2010,
+  "vol": "2010",
+  "iss": "1",
+  "pg": null
+ },
+ "10.1126/science.185.4157.1124": {
+  "title": "Judgment under Uncertainty: Heuristics and Biases",
+  "au": [
+   "Tversky, Amos",
+   "Kahneman, Daniel"
+  ],
+  "j": "Science",
+  "y": 1974,
+  "vol": "185",
+  "iss": "4157",
+  "pg": "1124-1131"
+ },
+ "10.1016/j.tics.2015.08.003": {
+  "title": "Mental Imagery: Functional Mechanisms and Clinical Applications",
+  "au": [
+   "Pearson, Joel",
+   "Naselaris, Thomas",
+   "Holmes, Emily A.",
+   "Kosslyn, Stephen M."
+  ],
+  "j": "Trends in Cognitive Sciences",
+  "y": 2015,
+  "vol": "19",
+  "iss": "10",
+  "pg": "590-602"
+ },
+ "10.1037/0022-3514.83.5.1198": {
+  "title": "The motivating function of thinking about the future: Expectations versus fantasies.",
+  "au": [
+   "Oettingen, Gabriele",
+   "Mayer, Doris"
+  ],
+  "j": "Journal of Personality and Social Psychology",
+  "y": 2002,
+  "vol": "83",
+  "iss": "5",
+  "pg": "1198-1212"
+ },
+ "10.1037/a0035173": {
+  "title": "Self-talk as a regulatory mechanism: How you do it matters.",
+  "au": [
+   "Kross, Ethan",
+   "Bruehlman-Senecal, Emma",
+   "Park, Jiyoung",
+   "Burson, Aleah",
+   "Dougherty, Adrienne",
+   "Shablack, Holly"
+  ],
+  "j": "Journal of Personality and Social Psychology",
+  "y": 2014,
+  "vol": "106",
+  "iss": "2",
+  "pg": "304-324"
+ },
+ "10.1038/nrn3916": {
+  "title": "The neuroscience of mindfulness meditation",
+  "au": [
+   "Tang, Yi-Yuan",
+   "Hölzel, Britta K.",
+   "Posner, Michael I."
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2015,
+  "vol": "16",
+  "iss": "4",
+  "pg": "213-225"
+ },
+ "10.1001/jamainternmed.2013.13018": {
+  "title": "Meditation Programs for Psychological Stress and Well-being",
+  "au": [
+   "Goyal, Madhav",
+   "Singh, Sonal",
+   "Sibinga, Erica M. S.",
+   "Gould, Neda F.",
+   "Rowland-Seymour, Anastasia",
+   "Sharma, Ritu"
+  ],
+  "j": "JAMA Internal Medicine",
+  "y": 2014,
+  "vol": "174",
+  "iss": "3",
+  "pg": "357"
+ },
+ "10.1007/s10484-014-9265-6": {
+  "title": "Use of Controlled Diaphragmatic Breathing for the Management of Motion Sickness in a Virtual Reality Environment",
+  "au": [
+   "Russell, Matthew Edward Brannon",
+   "Hoffman, Brittney",
+   "Stromberg, Sarah",
+   "Carlson, Charles R."
+  ],
+  "j": "Applied Psychophysiology and Biofeedback",
+  "y": 2014,
+  "vol": "39",
+  "iss": "3-4",
+  "pg": "269-277"
+ },
+ "10.1126/science.aac4716": {
+  "title": "Estimating the reproducibility of psychological science",
+  "au": [
+   ", "
+  ],
+  "j": "Science",
+  "y": 2015,
+  "vol": "349",
+  "iss": "6251",
+  "pg": null
+ },
+ "10.1126/science.aap9559": {
+  "title": "The spread of true and false news online",
+  "au": [
+   "Vosoughi, Soroush",
+   "Roy, Deb",
+   "Aral, Sinan"
+  ],
+  "j": "Science",
+  "y": 2018,
+  "vol": "359",
+  "iss": "6380",
+  "pg": "1146-1151"
+ },
+ "10.1037/1089-2680.2.2.175": {
+  "title": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+  "au": [
+   "Nickerson, Raymond S."
+  ],
+  "j": "Review of General Psychology",
+  "y": 1998,
+  "vol": "2",
+  "iss": "2",
+  "pg": "175-220"
+ },
+ "10.1145/3442188.3445922": {
+  "title": "On the Dangers of Stochastic Parrots",
+  "au": [
+   "Bender, Emily M.",
+   "Gebru, Timnit",
+   "McMillan-Major, Angelina",
+   "Shmitchell, Shmargaret"
+  ],
+  "j": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
+  "y": 2021,
+  "vol": null,
+  "iss": null,
+  "pg": "610-623"
+ },
+ "10.1038/s41586-021-03506-2": {
+  "title": "High-performance brain-to-text communication via handwriting",
+  "au": [
+   "Willett, Francis R.",
+   "Avansino, Donald T.",
+   "Hochberg, Leigh R.",
+   "Henderson, Jaimie M.",
+   "Shenoy, Krishna V."
+  ],
+  "j": "Nature",
+  "y": 2021,
+  "vol": "593",
+  "iss": "7858",
+  "pg": "249-254"
+ },
+ "10.1056/NEJMoa2027540": {
+  "title": "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria",
+  "au": [
+   "Moses, David A.",
+   "Metzger, Sean L.",
+   "Liu, Jessie R.",
+   "Anumanchipalli, Gopala K.",
+   "Makin, Joseph G.",
+   "Sun, Pengfei F."
+  ],
+  "j": "New England Journal of Medicine",
+  "y": 2021,
+  "vol": "385",
+  "iss": "3",
+  "pg": "217-227"
+ },
+ "10.1126/science.1130197": {
+  "title": "Detecting Awareness in the Vegetative State",
+  "au": [
+   "Owen, Adrian M.",
+   "Coleman, Martin R.",
+   "Boly, Melanie",
+   "Davis, Matthew H.",
+   "Laureys, Steven",
+   "Pickard, John D."
+  ],
+  "j": "Science",
+  "y": 2006,
+  "vol": "313",
+  "iss": "5792",
+  "pg": "1402-1402"
+ },
+ "10.1126/scitranslmed.3006294": {
+  "title": "A Theoretically Based Index of Consciousness Independent of Sensory Processing and Behavior",
+  "au": [
+   "Casali, Adenauer G.",
+   "Gosseries, Olivia",
+   "Rosanova, Mario",
+   "Boly, Mélanie",
+   "Sarasso, Simone",
+   "Casali, Karina R."
+  ],
+  "j": "Science Translational Medicine",
+  "y": 2013,
+  "vol": "5",
+  "iss": "198",
+  "pg": null
+ },
+ "10.4236/health.2018.109088": {
+  "title": "Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System",
+  "au": [
+   "Akimoto, Kaho",
+   "Hu, Ailing",
+   "Yamaguchi, Takuji",
+   "Kobayashi, Hiroyuki"
+  ],
+  "j": "Health",
+  "y": 2018,
+  "vol": "10",
+  "iss": "09",
+  "pg": "1159-1170"
+ },
+ "10.1016/S0166-2236(00)01779-2": null,
+ "10.1002/ejsp.674": {
+  "title": "How are habits formed: Modelling habit formation in the real world",
+  "au": [
+   "Lally, Phillippa",
+   "van Jaarsveld, Cornelia H. M.",
+   "Potts, Henry W. W.",
+   "Wardle, Jane"
+  ],
+  "j": "European Journal of Social Psychology",
+  "y": 2009,
+  "vol": "40",
+  "iss": "6",
+  "pg": "998-1009"
+ },
+ "10.1089/107555304323062293": {
+  "title": "Electroencephalographic Evidence of Correlated Event-Related Signals Between the Brains of Spatially and Sensory Isolated Human Subjects",
+  "au": [
+   "Standish, Leanna J.",
+   "Kozak, Leila",
+   "Johnson, L. Clark",
+   "Richards, Todd"
+  ],
+  "j": "The Journal of Alternative and Complementary Medicine",
+  "y": 2004,
+  "vol": "10",
+  "iss": "2",
+  "pg": "307-314"
+ },
+ "10.1016/s0304-3940(02)01248-x": {
+  "title": "Correlations between brain electrical activities of two spatially separated human subjects",
+  "au": [
+   "Wackermann, Jiřı́",
+   "Seiter, Christian",
+   "Keibel, Holger",
+   "Walach, Harald"
+  ],
+  "j": "Neuroscience Letters",
+  "y": 2003,
+  "vol": "336",
+  "iss": "1",
+  "pg": "60-64"
+ },
+ "10.4006/1.3029159": {
+  "title": "The Einstein‐Podolsky‐Rosen Paradox in the Brain: The Transferred Potential",
+  "au": [
+   "Grinberg‐Zylberbaum, J.",
+   "Delaflor, M.",
+   "Attie, L.",
+   "Goswami, A."
+  ],
+  "j": "Physics Essays",
+  "y": 1994,
+  "vol": "7",
+  "iss": "4",
+  "pg": "422-428"
+ },
+ "10.1371/journal.pbio.1002533": {
+  "title": "Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+  "au": [
+   "Sender, Ron",
+   "Fuchs, Shai",
+   "Milo, Ron"
+  ],
+  "j": "PLOS Biology",
+  "y": 2016,
+  "vol": "14",
+  "iss": "8",
+  "pg": "e1002533"
+ },
+ "10.1038/nrn2762": {
+  "title": "The memory function of sleep",
+  "au": [
+   "Diekelmann, Susanne",
+   "Born, Jan"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2010,
+  "vol": "11",
+  "iss": "2",
+  "pg": "114-126"
+ },
+ "10.1371/journal.pmed.1000316": {
+  "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+  "au": [
+   "Holt-Lunstad, Julianne",
+   "Smith, Timothy B.",
+   "Layton, J. Bradley"
+  ],
+  "j": "PLoS Medicine",
+  "y": 2010,
+  "vol": "7",
+  "iss": "7",
+  "pg": "e1000316"
+ },
+ "10.1017/S0140525X00038188": {
+  "title": "On a confusion about a function of consciousness",
+  "au": [
+   "Block, Ned"
+  ],
+  "j": "Behavioral and Brain Sciences",
+  "y": 1995,
+  "vol": "18",
+  "iss": "2",
+  "pg": "227-247"
+ },
+ "10.1007/s00426-018-0991-8": null,
+ "10.1111/j.1467-9280.1997.tb00403.x": {
+  "title": "Writing About Emotional Experiences as a Therapeutic Process",
+  "au": [
+   "Pennebaker, James W."
+  ],
+  "j": "Psychological Science",
+  "y": 1997,
+  "vol": "8",
+  "iss": "3",
+  "pg": "162-166"
+ },
+ "10.1073/pnas.1321664111": {
+  "title": "Bodily maps of emotions",
+  "au": [
+   "Nummenmaa, Lauri",
+   "Glerean, Enrico",
+   "Hari, Riitta",
+   "Hietanen, Jari K."
+  ],
+  "j": "Proceedings of the National Academy of Sciences",
+  "y": 2013,
+  "vol": "111",
+  "iss": "2",
+  "pg": "646-651"
+ },
+ "10.1038/s41583-022-00587-4": {
+  "title": "Theories of consciousness",
+  "au": [
+   "Seth, Anil K.",
+   "Bayne, Tim"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2022,
+  "vol": "23",
+  "iss": "7",
+  "pg": "439-452"
+ },
+ "10.1016/j.neuron.2020.01.026": {
+  "title": "Conscious Processing and the Global Neuronal Workspace Hypothesis",
+  "au": [
+   "Mashour, George A.",
+   "Roelfsema, Pieter",
+   "Changeux, Jean-Pierre",
+   "Dehaene, Stanislas"
+  ],
+  "j": "Neuron",
+  "y": 2020,
+  "vol": "105",
+  "iss": "5",
+  "pg": "776-798"
+ },
+ "10.1038/nrn.2016.22": {
+  "title": "Neural correlates of consciousness: progress and problems",
+  "au": [
+   "Koch, Christof",
+   "Massimini, Marcello",
+   "Boly, Melanie",
+   "Tononi, Giulio"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2016,
+  "vol": "17",
+  "iss": "5",
+  "pg": "307-321"
+ },
+ "10.1038/nrn2113": {
+  "title": "The cortical organization of speech processing",
+  "au": [
+   "Hickok, Gregory",
+   "Poeppel, David"
+  ],
+  "j": "Nature Reviews Neuroscience",
+  "y": 2007,
+  "vol": "8",
+  "iss": "5",
+  "pg": "393-402"
+ },
+ "10.3389/fpsyg.2010.00166": {
+  "title": "Mental imagery of speech and movement implicates the dynamics of internal forward models",
+  "au": [
+   "Tian, Xing"
+  ],
+  "j": "Frontiers in Psychology",
+  "y": 2010,
+  "vol": "1",
+  "iss": null,
+  "pg": null
+ },
+ "10.1523/JNEUROSCI.3135-09.2009": null,
+ "10.1038/nature04286": {
+  "title": "Sleep-dependent memory consolidation",
+  "au": [
+   "Stickgold, Robert"
+  ],
+  "j": "Nature",
+  "y": 2005,
+  "vol": "437",
+  "iss": "7063",
+  "pg": "1272-1278"
+ },
+ "10.1103/PhysRevD.7.2333": {
+  "title": "Black Holes and Entropy",
+  "au": [
+   "Bekenstein, Jacob D."
+  ],
+  "j": "Physical Review D",
+  "y": 1973,
+  "vol": "7",
+  "iss": "8",
+  "pg": "2333-2346"
+ },
+ "10.1051/0004-6361/201833910": {
+  "title": "<i>Planck</i>\n                    2018 results",
+  "au": [
+   ", ",
+   "Aghanim, N.",
+   "Akrami, Y.",
+   "Ashdown, M.",
+   "Aumont, J.",
+   "Baccigalupi, C."
+  ],
+  "j": "Astronomy &amp; Astrophysics",
+  "y": 2020,
+  "vol": "641",
+  "iss": null,
+  "pg": "A6"
+ },
+ "10.3945/jn.111.142000": {
+  "title": "Mild Dehydration Affects Mood in Healthy Young Women,",
+  "au": [
+   "Armstrong, Lawrence E.",
+   "Ganio, Matthew S.",
+   "Casa, Douglas J.",
+   "Lee, Elaine C.",
+   "McDermott, Brendon P.",
+   "Klau, Jennifer F."
+  ],
+  "j": "The Journal of Nutrition",
+  "y": 2012,
+  "vol": "142",
+  "iss": "2",
+  "pg": "382-388"
+ },
+ "10.1371/journal.pone.0001295": {
+  "title": "Does Time Really Slow Down during a Frightening Event?",
+  "au": [
+   "Stetson, Chess",
+   "Fiesta, Matthew P.",
+   "Eagleman, David M."
+  ],
+  "j": "PLoS ONE",
+  "y": 2007,
+  "vol": "2",
+  "iss": "12",
+  "pg": "e1295"
+ },
+ "10.1016/j.concog.2007.12.006": {
+  "title": "The phenomena of inner experience",
+  "au": [
+   "Heavey, Christopher L.",
+   "Hurlburt, Russell T."
+  ],
+  "j": "Consciousness and Cognition",
+  "y": 2008,
+  "vol": "17",
+  "iss": "3",
+  "pg": "798-810"
+ }
+}
